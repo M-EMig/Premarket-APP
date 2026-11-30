@@ -16,13 +16,13 @@
     "NKE": {
       "shares": 27.15871735527825,
       "avg_price": 36.279998779296875,
-      "underwater": false,
+      "underwater": true,
       "opened": "2026-11-30"
     },
     "AAPL": {
       "shares": 2.7549804383162706,
       "avg_price": 357.6498107910156,
-      "underwater": false,
+      "underwater": true,
       "opened": "2026-11-30"
     },
     "TSLA": {
