@@ -1,8 +1,8 @@
 {
-  "generated": "2026-11-30T14:55:46.655922",
+  "generated": "2026-12-01T22:16:38.763946",
   "mode": "report",
   "depot": {
-    "value": 9853.155336786462,
+    "value": 9808.667594298644,
     "start": 10000.0,
     "cash": 5063.768206519042,
     "positions": {
@@ -21,13 +21,13 @@
       "NKE": {
         "shares": 27.15871735527825,
         "avg_price": 36.279998779296875,
-        "underwater": false,
+        "underwater": true,
         "opened": "2026-11-30"
       },
       "AAPL": {
         "shares": 2.7549804383162706,
         "avg_price": 357.6498107910156,
-        "underwater": false,
+        "underwater": true,
         "opened": "2026-11-30"
       },
       "TSLA": {
@@ -41,10 +41,10 @@
   "analyses": [
     {
       "ticker": "AAPL",
-      "price": 357.6498107910156,
-      "rsi": 58.43711784542497,
-      "drop20": -0.2482840778408435,
-      "mom5": 4.405013235627675,
+      "price": 351.19000244140625,
+      "rsi": 53.12560940135003,
+      "drop20": -2.049982129844996,
+      "mom5": 0.6044505415104373,
       "score": 2,
       "rec": "BUY",
       "why": [
@@ -57,17 +57,17 @@
     },
     {
       "ticker": "SAP.DE",
-      "price": 192.75999450683594,
-      "rsi": 32.32572412563978,
-      "drop20": -10.655854226263761,
-      "mom5": 3.445314100631358,
+      "price": 189.77999877929688,
+      "rsi": 29.085163096584424,
+      "drop20": -12.037080519445254,
+      "mom5": -0.15782988682021548,
       "score": 2,
       "rec": "BUY",
       "why": [
         "Kurs unter SMA50 (Abwärtstrend)",
         "SMA20 über SMA50",
-        "RSI 32: überverkauft",
-        "-10.7 % unter 20-Tage-Hoch (Rücksetzer)"
+        "RSI 29: überverkauft",
+        "-12.0 % unter 20-Tage-Hoch (Rücksetzer)"
       ],
       "high20": 215.75,
       "downtrend": false,
@@ -75,32 +75,32 @@
     },
     {
       "ticker": "TSLA",
-      "price": 405.70001220703125,
-      "rsi": 59.24688067956361,
+      "price": 424.4599914550781,
+      "rsi": 63.41419435892004,
       "drop20": 0.0,
-      "mom5": 17.315367420796115,
+      "mom5": 10.11778157644283,
       "score": 2,
       "rec": "BUY",
       "why": [
         "Kurs über SMA50 (Aufwärtstrend)",
         "SMA20 über SMA50"
       ],
-      "high20": 405.70001220703125,
+      "high20": 424.4599914550781,
       "downtrend": false,
       "from_news": false
     },
     {
       "ticker": "MSFT",
-      "price": 493.6400146484375,
-      "rsi": 22.170315011650516,
-      "drop20": -11.01230433055662,
-      "mom5": 1.882280574911066,
+      "price": 475.4599914550781,
+      "rsi": 20.270744916728972,
+      "drop20": -14.289588025530687,
+      "mom5": -3.4599002121668776,
       "score": 1,
       "rec": "HOLD",
       "why": [
         "Kurs unter SMA50 (Abwärtstrend)",
-        "RSI 22: überverkauft",
-        "-11.0 % unter 20-Tage-Hoch (Rücksetzer)"
+        "RSI 20: überverkauft",
+        "-14.3 % unter 20-Tage-Hoch (Rücksetzer)"
       ],
       "high20": 554.7283935546875,
       "downtrend": true,
@@ -108,16 +108,16 @@
     },
     {
       "ticker": "ASML",
-      "price": 1338.1199951171875,
-      "rsi": 34.301450578290144,
-      "drop20": -13.7887057553713,
-      "mom5": 5.6783202032532065,
+      "price": 1332.5,
+      "rsi": 34.51383092746873,
+      "drop20": -14.150786177507724,
+      "mom5": -3.7057934217284094,
       "score": 1,
       "rec": "HOLD",
       "why": [
         "Kurs unter SMA50 (Abwärtstrend)",
-        "RSI 34: überverkauft",
-        "-13.8 % unter 20-Tage-Hoch (Rücksetzer)"
+        "RSI 35: überverkauft",
+        "-14.2 % unter 20-Tage-Hoch (Rücksetzer)"
       ],
       "high20": 1552.1400146484375,
       "downtrend": true,
@@ -125,16 +125,16 @@
     },
     {
       "ticker": "NKE",
-      "price": 36.279998779296875,
-      "rsi": 37.43016938361519,
-      "drop20": -10.397635773398516,
-      "mom5": 10.206563782622503,
+      "price": 35.36000061035156,
+      "rsi": 38.203862984184916,
+      "drop20": -12.66979712387477,
+      "mom5": 4.739343508195093,
       "score": 1,
       "rec": "HOLD",
       "why": [
         "Kurs unter SMA50 (Abwärtstrend)",
         "SMA20 über SMA50",
-        "-10.4 % unter 20-Tage-Hoch (Rücksetzer)"
+        "-12.7 % unter 20-Tage-Hoch (Rücksetzer)"
       ],
       "high20": 40.4900016784668,
       "downtrend": false,
@@ -142,15 +142,15 @@
     },
     {
       "ticker": "NVDA",
-      "price": 148.79010009765625,
-      "rsi": 37.65088372523614,
-      "drop20": -28.01291869942467,
-      "mom5": 18.529516087429098,
+      "price": 156.6699981689453,
+      "rsi": 44.71818724308171,
+      "drop20": -24.200495273902234,
+      "mom5": -5.077252182894309,
       "score": 0,
       "rec": "HOLD",
       "why": [
         "Kurs unter SMA50 (Abwärtstrend)",
-        "-28.0 % unter 20-Tage-Hoch (Rücksetzer)"
+        "-24.2 % unter 20-Tage-Hoch (Rücksetzer)"
       ],
       "high20": 206.69000244140625,
       "downtrend": true,
@@ -158,15 +158,15 @@
     },
     {
       "ticker": "MU",
-      "price": 689.280029296875,
-      "rsi": 46.45460645749894,
-      "drop20": -19.39187826259008,
-      "mom5": 15.940861881974255,
+      "price": 731.5800170898438,
+      "rsi": 50.49544617637818,
+      "drop20": -14.445089699769264,
+      "mom5": 3.374311780543904,
       "score": 0,
       "rec": "HOLD",
       "why": [
         "Kurs unter SMA50 (Abwärtstrend)",
-        "-19.4 % unter 20-Tage-Hoch (Rücksetzer)"
+        "-14.4 % unter 20-Tage-Hoch (Rücksetzer)"
       ],
       "high20": 855.0999755859375,
       "downtrend": true,
@@ -174,10 +174,10 @@
     },
     {
       "ticker": "URTH",
-      "price": 198.25,
-      "rsi": 40.29541190609063,
-      "drop20": -4.627890192504303,
-      "mom5": 5.772825986786079,
+      "price": 200.02000427246094,
+      "rsi": 44.46047903611657,
+      "drop20": -3.7763943951127255,
+      "mom5": 2.4430239551656463,
       "score": -1,
       "rec": "HOLD",
       "why": [
@@ -190,349 +190,354 @@
   ],
   "alerts": [
     {
-      "ticker": "TSLA",
-      "action": "sell",
-      "type": "Break-even",
-      "msg": "TSLA: war im Minus, jetzt +1.5 %. Ausstieg zum Ausgleich."
-    },
-    {
       "ticker": "MSFT",
       "action": "info",
       "type": "Im Minus",
-      "msg": "MSFT: -11.2 %, warte auf nächstes Plus."
+      "msg": "MSFT: -14.4 %, warte auf nächstes Plus."
     },
     {
       "ticker": "SAP.DE",
       "action": "info",
       "type": "Im Minus",
-      "msg": "SAP.DE: -6.7 %, warte auf nächstes Plus."
+      "msg": "SAP.DE: -8.3 %, warte auf nächstes Plus."
     },
     {
       "ticker": "NKE",
-      "action": "buy",
-      "type": "Einstieg",
-      "msg": "NKE: -10.4 % unter 20-Tage-Hoch (Kurs 36.28), möglicher Einstieg. Analyst: HOLD."
+      "action": "info",
+      "type": "Im Minus",
+      "msg": "NKE: -2.6 %, warte auf nächstes Plus."
+    },
+    {
+      "ticker": "AAPL",
+      "action": "info",
+      "type": "Im Minus",
+      "msg": "AAPL: -1.8 %, warte auf nächstes Plus."
     }
   ],
-  "trades": [
-    "VERKAUF TSLA: 2.49 Stk. zu 405.70, +1.5 % (Break-even)",
-    "KAUF NKE: 27.16 Stk. zu 36.28 (Einstieg)",
-    "KAUF AAPL: 2.75 Stk. zu 357.65 (Analyst: BUY)",
-    "KAUF TSLA: 2.43 Stk. zu 405.70 (Analyst: BUY)"
-  ],
+  "trades": [],
   "news": {
     "general": [
       {
-        "title": "AfD in Sachsen-Anhalt: Parteien wollen weiter nach einer Alternative zu Siegmund suchen",
-        "link": "https://www.handelsblatt.com/politik/deutschland/afd-in-sachsen-anhalt-parteien-wollen-weiter-nach-einer-alternative-zu-siegmund-suchen/100273809.html",
+        "title": "Benzin: Bundesregierung einigt sich auf Spritpreisdeckel",
+        "link": "https://www.handelsblatt.com/politik/deutschland/benzin-bundesregierung-einigt-sich-auf-spritpreisdeckel/100274264.html",
         "source": "Handelsblatt Schlagzeilen"
       },
       {
-        "title": "E-Commerce: Viele Händler ziehen ernüchternde Bilanz des Black Friday",
-        "link": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/e-commerce-viele-haendler-ziehen-ernuechternde-bilanz-des-black-friday/100272309.html",
+        "title": "Künstliche Intelligenz: OpenAI soll Mittelabfluss von 45 Milliarden Dollar drohen",
+        "link": "https://www.handelsblatt.com/technik/ki/ki-openai-soll-mittelabfluss-von-45-milliarden-dollar-drohen/100274258.html",
         "source": "Handelsblatt Schlagzeilen"
       },
       {
-        "title": "Raumfahrt: Isar Aerospace will neue Rakete bauen – so groß wie die „New Glenn“",
-        "link": "https://www.handelsblatt.com/technik/forschung-innovation/raumfahrt-deutsche-isar-aerospace-will-101-meter-hohe-rakete-bauen/100272343.html",
+        "title": "Notfälle: Einsatz zu verdächtigem Paket auf britischem Stützpunkt",
+        "link": "https://www.handelsblatt.com/politik/international/notfaelle-einsatz-zu-verdaechtigem-paket-auf-britischem-stuetzpunkt/100274257.html",
         "source": "Handelsblatt Schlagzeilen"
       },
       {
-        "title": "Wall Street: Anleger kaufen KI-Aktien zurück – Anthropic legt zu",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-anleger-kaufen-ki-aktien-zurueck-anthropic-legt-zu/100273765.html",
+        "title": "+++ USA unter Trump +++: USA und Türkei – Einigung im Streit um russische Raketenabwehrsysteme",
+        "link": "https://www.handelsblatt.com/politik/international/usa-usa-und-tuerkei-einigung-im-streit-um-russische-raketenabwehrsysteme/29669594.html",
         "source": "Handelsblatt Schlagzeilen"
       },
       {
-        "title": "Libyen-Affäre: Schlappe für Sarkozy: Gericht bestätigt Haftstrafe",
-        "link": "https://www.handelsblatt.com/politik/international/libyen-affaere-schlappe-fuer-sarkozy-gericht-bestaetigt-haftstrafe/100273609.html",
+        "title": "Tankstellen: Bundesregierung einigt sich über Spritpreisdeckel",
+        "link": "https://www.handelsblatt.com/politik/deutschland/tankstellen-bundesregierung-einigt-sich-ueber-spritpreisdeckel/100274252.html",
         "source": "Handelsblatt Schlagzeilen"
       },
       {
-        "title": "Verbraucherpreise: Die Inflation sinkt – doch die EZB hat sich längst festgelegt",
-        "link": "https://www.handelsblatt.com/finanzen/geldpolitik/ezb-die-inflation-sinkt-doch-die-notenbank-hat-sich-laengst-festgelegt/100271251.html",
+        "title": "EU-Verordnung: EU kippt umstrittene Pflicht für kleine Online-Händler",
+        "link": "https://www.handelsblatt.com/politik/international/eu-verordnung-eu-kippt-umstrittene-pflicht-fuer-kleine-online-haendler/100274250.html",
         "source": "Handelsblatt Schlagzeilen"
       },
       {
-        "title": "Rohstoffe: Kongo stoppt Kobaltexporte – und will so die Preise treiben",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/rohstoffe-kongo-stoppt-kobaltexporte-und-will-so-die-preise-treiben/100273774.html",
+        "title": "Pakete ins Ausland: EU kippt umstrittene Pflicht für kleine Online-Händler",
+        "link": "https://www.handelsblatt.com/politik/deutschland/pakete-ins-ausland-eu-kippt-umstrittene-pflicht-fuer-kleine-online-haendler/100274247.html",
         "source": "Handelsblatt Schlagzeilen"
       },
       {
-        "title": "Biotech: Nachfolger für Posten von Gründerin Türeci bei Biontech steht fest",
-        "link": "https://www.handelsblatt.com/unternehmen/industrie/biontech-der-nachfolger-fuer-den-posten-des-medizinchefs-steht-fest/100273821.html",
+        "title": "Wall Street: US-Börsen schließen im Plus – Nvidia-Aktie im Fokus",
+        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-schliessen-im-plus-nvidia-aktie-im-fokus/100274166.html",
         "source": "Handelsblatt Schlagzeilen"
       },
       {
-        "title": "Rentenstreit: Koalitionsstreit: Was für und gegen „Rente mit 63“ spricht",
-        "link": "https://www.handelsblatt.com/politik/deutschland/rentenstreit-koalitionsstreit-was-fuer-und-gegen-rente-mit-63-spricht/100273827.html",
+        "title": "Jensen Huang: Nvidia-CEO hielt Alice Huang nach eigenen Worten „nicht für eine Spionin“",
+        "link": "https://www.handelsblatt.com/technik/it-internet/jensen-huang-nvidia-ceo-hielt-alice-huang-nach-eigenen-worten-nicht-fuer-eine-spionin/100273906.html",
         "source": "Handelsblatt Schlagzeilen"
       },
       {
-        "title": "Nach der Wahl: Rechtsbündnis triumphiert: Jubel und viele Sorgen in Spanien",
-        "link": "https://www.handelsblatt.com/politik/international/nach-der-wahl-rechtsbuendnis-triumphiert-jubel-und-viele-sorgen-in-spanien/100273588.html",
+        "title": "Theranos: Drei Stunden Blickduell mit Betrügerin Elizabeth Holmes",
+        "link": "https://www.handelsblatt.com/unternehmen/dienstleister/you-can-see-everything-wie-glaubwuerdig-ist-der-elizabeth-holmes-film/100274191.html",
         "source": "Handelsblatt Schlagzeilen"
       },
       {
-        "title": "Tankkosten: Finanzministerium will Spritpreisdeckel auch an der Autobahn",
-        "link": "https://www.handelsblatt.com/politik/deutschland/tankkosten-finanzministerium-will-spritpreisdeckel-auch-an-der-autobahn/100273826.html",
+        "title": "Kraftstoffe: Ist ein Spritpreisdeckel für Autobahntankstellen illegal?",
+        "link": "https://www.handelsblatt.com/politik/deutschland/kraftstoff-ist-ein-spritpreisdeckel-fuer-autobahntankstellen-illegal/100274232.html",
         "source": "Handelsblatt Schlagzeilen"
       },
       {
-        "title": "Dax-Sentiment: Der Optimismus der Anleger steigt schneller als die Kurse",
-        "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/dax-der-optimismus-der-anleger-steigt-schneller-als-die-kurse/100273655.html",
+        "title": "Michael Quirmbach: Gerresheimer macht Pharma-Manager zum neuen Vorstandschef – Aktie legt kräftig zu",
+        "link": "https://www.handelsblatt.com/unternehmen/industrie/gerresheimer-michael-quirmbach-neuer-vorstandsvorsitzender-aktie-legt-zu/100274229.html",
         "source": "Handelsblatt Schlagzeilen"
       },
       {
-        "title": "Bundesgerichtshof: BGH-Urteil: Warum der Bund für Corona-Impfschäden haftet",
-        "link": "https://www.handelsblatt.com/politik/deutschland/bundesgerichtshof-bgh-urteil-warum-der-bund-fuer-corona-impfschaeden-haftet/100273812.html",
+        "title": "Ford-Aus in Köln: Wüst verlangt von Ford „anständiges“ Vorgehen ohne betriebsbedingte Kündigungen",
+        "link": "https://www.handelsblatt.com/unternehmen/industrie/koeln-wuest-verlangt-von-ford-anstaendiges-vorgehen/100274051.html",
         "source": "Handelsblatt Schlagzeilen"
       },
       {
-        "title": "Justiz: Ex-Präsident Duterte beteuert Unschuld vor Weltstrafgericht",
-        "link": "https://www.handelsblatt.com/politik/international/justiz-ex-praesident-duterte-beteuert-unschuld-vor-weltstrafgericht/100273604.html",
+        "title": "Dax aktuell: Dax schließt im Plus – MDax-Aktie steigt um fast zwölf Prozent",
+        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-im-plus-gerresheimer-legt-stark-zu/100273989.html",
         "source": "Handelsblatt Schlagzeilen"
       },
       {
-        "title": "+++ Iran-Krieg +++: Huthi-Miliz: Haben Saudi-Arabien Friedensangebot gemacht",
-        "link": "https://www.handelsblatt.com/politik/international/iran-krieg-huthi-miliz-haben-saudi-arabien-friedensangebot-gemacht/100136895.html",
+        "title": "US-Kongress: Kampfabstimmung: Schumer behält Demokraten-Vorsitz im Senat",
+        "link": "https://www.handelsblatt.com/politik/international/us-kongress-kampfabstimmung-schumer-behaelt-demokraten-vorsitz-im-senat/100274236.html",
         "source": "Handelsblatt Schlagzeilen"
       },
       {
-        "title": "Regierung: Kristersson erneut zum Ministerpräsidenten in Schweden gewählt",
-        "link": "https://www.handelsblatt.com/politik/international/schweden-kristersson-erneut-zum-regierungschef-gewaehlt/100273795.html",
+        "title": "Alterssicherung: Früher Ruhestand, hohe Renten: Wie Frankreich seinen Staatshaushalt überfordert",
+        "link": "https://www.handelsblatt.com/politik/international/alterssicherung-wie-frankreichs-rentensystem-den-staatshaushalt-ueberfordert/100269029.html",
         "source": "Handelsblatt Schlagzeilen"
       },
       {
-        "title": "Kommentar: Merz sollte bei der Rente zugreifen, bevor Schwesig die SPD übernimmt",
-        "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-merz-sollte-bei-der-rente-zugreifen-bevor-schwesig-uebernimmt/100273661.html",
+        "title": "PDF: Handelsblatt vom 02. Dezember 2026",
+        "link": "https://www.handelsblatt.com/epaper-pdf/pdf-handelsblatt-vom-02.-dezember-2026/100273841.html",
         "source": "Handelsblatt Schlagzeilen"
       },
       {
-        "title": "Regierungsbildung: Von Angern: Suche nach Alternative zu Siegmund noch möglich",
-        "link": "https://www.handelsblatt.com/politik/deutschland/regierungsbildung-von-angern-suche-nach-alternative-zu-siegmund-noch-moeglich/100273811.html",
+        "title": "Märkte Insight: Warum Diesel und Benzin trotz Ölpreisverfall teuer bleiben dürften",
+        "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/oelpreis-warum-diesel-und-benzin-trotz-oelpreisverfall-teuer-bleiben-duerften/100273075.html",
         "source": "Handelsblatt Schlagzeilen"
       },
       {
-        "title": "Frankreich: Sarkozy wegen Mitgliedschaft in krimineller Vereinigung verurteilt",
-        "link": "https://www.handelsblatt.com/politik/international/frankreich-sarkozy-wegen-mitgliedschaft-in-krimineller-vereinigung-verurteilt/100273798.html",
+        "title": "Parteien: 111 Thesen der SPD: Kampfansage an Milliardäre und Forderung nach mehr Staatseigentum",
+        "link": "https://www.handelsblatt.com/politik/deutschland/spd-sozialdemokraten-formulieren-111-grundsatz-thesen-und-eine-kampfansage/100272506.html",
         "source": "Handelsblatt Schlagzeilen"
       },
       {
-        "title": "Verbraucherpreise: Inflationsrate sinkt im November auf 2,6 Prozent",
-        "link": "https://www.handelsblatt.com/politik/deutschland/verbraucherpreise-inflationsrate-sinkt-im-november-auf-26-prozent/100273783.html",
+        "title": "Fahrzeugproduktion in Köln: Ford stellt Kölner Autoproduktion nach fast 100 Jahren ein",
+        "link": "https://www.handelsblatt.com/politik/deutschland/fahrzeugproduktion-in-koeln-ford-stellt-koelner-autoproduktion-nach-fast-100-jahren-ein/100274067.html",
         "source": "Handelsblatt Schlagzeilen"
       },
       {
-        "title": "Regierungsbildung: Wie geht es in Spanien nach der Wahl weiter?",
-        "link": "https://www.handelsblatt.com/politik/international/regierungsbildung-wie-geht-es-in-spanien-nach-der-wahl-weiter/100273800.html",
+        "title": "Viele Regeln für Rückgaben: Weihnachtsgeschenke zurückgeben? - darauf kommt es an",
+        "link": "https://www.handelsblatt.com/finanzen/steuern-recht/viele-regeln-fuer-rueckgaben-weihnachtsgeschenke-zurueckgeben-darauf-kommt-es-an/100274227.html",
         "source": "Handelsblatt Schlagzeilen"
       },
       {
-        "title": "Hoffnungszeichen: Isar Aerospace will 100 Meter hohe Riesenrakete bauen",
-        "link": "https://www.handelsblatt.com/politik/deutschland/hoffnungszeichen-isar-aerospace-will-100-meter-hohe-riesenrakete-bauen/100273799.html",
+        "title": "Today: Ford baut bald keine Autos mehr in Deutschland | Blackrocks Anlagestrategie für 2027",
+        "link": "https://www.handelsblatt.com/audio/today/podcast-handelsblatt-today-ford-baut-bald-keine-autos-mehr-in-deutschland-blackrocks-anlagestrategie-fuer-2027/100274221.html",
         "source": "Handelsblatt Schlagzeilen"
       },
       {
-        "title": "Grüüün: 200.000 Kunden als Kollateralschaden – die waghalsigen Pläne des Mario Münch",
-        "link": "https://www.handelsblatt.com/unternehmen/energie/grueueuen-200.000-kunden-als-kollateralschaden-mario-muenchs-waghalsige-plaene/100273736.html",
+        "title": "USA: Chuck Schumer gewinnt Kampfabstimmung um Fraktionsvorsitz der Demokraten im Senat",
+        "link": "https://www.handelsblatt.com/politik/international/demokraten-chuck-schumer-gewinnt-kampfabstimmung-um-fraktionsvorsitz-im-senat/100274222.html",
         "source": "Handelsblatt Schlagzeilen"
       },
       {
-        "title": "Übernahme: Leopard‑2-Zulieferer: Rüstungsfirma Stahlkontor geht an Finanzinvestor Carlyle",
-        "link": "https://www.handelsblatt.com/unternehmen/industrie/ruestung-finanzinvestor-carlyle-kauft-zulieferer-stahlkontor/100273646.html",
+        "title": "Gefährdungslage in Trier: Anschlagsdrohung führte zu Großeinsatz – 22-Jähriger in Haft",
+        "link": "https://www.handelsblatt.com/politik/deutschland/gefaehrdungslage-in-trier-anschlagsdrohung-fuehrte-zu-grosseinsatz-22-jaehriger-in-haft/100274178.html",
         "source": "Handelsblatt Schlagzeilen"
       },
       {
-        "title": "US-Übernahme: Accenture übernimmt Mehrheit an VW-Tochter IAV",
-        "link": "https://www.handelsblatt.com/unternehmen/industrie/us-uebernahme-accenture-uebernimmt-mehrheit-an-vw-tochter-iav/100273770.html",
+        "title": "Erkenntnisse zusammentragen: SPD-Forderung an Innenministerkonferenz: AfD-Verbot prüfen",
+        "link": "https://www.handelsblatt.com/politik/deutschland/erkenntnisse-zusammentragen-spd-forderung-an-innenministerkonferenz-afd-verbot-pruefen/100274223.html",
         "source": "Handelsblatt Schlagzeilen"
       },
       {
-        "title": "S&P 500 November Rout: Insider Buying Surges to Highest Since 2025",
-        "link": "https://www.bloomberg.com/news/articles/2026-11-30/insider-buying-hits-highest-since-trade-war-as-us-stocks-swoon",
+        "title": "California Sues Berkshire Over Alleged Gas Price Gouging",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-01/california-sues-berkshire-over-alleged-gas-manipulation-scheme",
         "source": "Bloomberg Markets"
       },
       {
-        "title": "US Stocks Advance as AI Rally Gathers Momentum: Markets Wrap",
-        "link": "https://www.bloomberg.com/news/articles/2026-11-29/stock-market-today-dow-s-p-live-updates",
+        "title": "Trabuco acena ao mercado com promessa de disciplina fiscal",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-01/trabuco-acena-ao-mercado-com-promessa-de-fiscal-video",
         "source": "Bloomberg Markets"
       },
       {
-        "title": "Stocks Climb as Bulls Buy Tech Stocks, Holiday Shopping Surges",
-        "link": "https://www.bloomberg.com/news/articles/2026-11-30/futures-climb-as-bulls-buy-tech-stocks-holiday-shopping-surges",
+        "title": "Traders Place Big Options Bet on Fed Cuts as Soon as Late 2027",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-01/traders-place-big-options-bet-on-fed-cuts-as-soon-as-late-2027",
         "source": "Bloomberg Markets"
       },
       {
-        "title": "Goldman Says Hedge Funds Return to Buying US Stocks After Month",
-        "link": "https://www.bloomberg.com/news/articles/2026-11-30/goldman-says-hedge-funds-return-to-buying-us-stocks-after-month",
+        "title": "Gold Slips as Strong US Jobs Data Bolsters Fed Rate-Hike Bets",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-01/gold-holds-drop-as-rate-hike-bets-offset-equity-driven-recovery",
         "source": "Bloomberg Markets"
       },
       {
-        "title": "Latest Oil Market News and Analysis for Nov. 30",
-        "link": "https://www.bloomberg.com/news/articles/2026-11-29/latest-oil-market-news-and-analysis-for-nov-30",
+        "title": "Vale Sets Sights on Joining Copper’s Exclusive Million-Ton Club",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-01/vale-sets-sights-on-joining-copper-s-exclusive-million-ton-club",
         "source": "Bloomberg Markets"
       },
       {
-        "title": "Tata Sons Said to Approve Listing Undeterred by Legal Overhang",
-        "link": "https://www.bloomberg.com/news/articles/2026-11-30/tata-sons-said-to-approve-going-public-amid-tata-trusts-lawsuit",
+        "title": "Marvell Raises Revenue Outlook as AI Chip Stocks Extend Three-Day Rally | Closing Bell",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-01/marvell-raises-revenue-outlook-closing-bell-video",
         "source": "Bloomberg Markets"
       },
       {
-        "title": "Qantas: See Demand Remain Really Resilient",
-        "link": "https://www.bloomberg.com/news/videos/2026-11-30/qantas-see-demand-remain-really-resilient-video",
+        "title": "Zoltan Pozsar Says the AI Trade Is Getting Tapered",
+        "link": "https://www.bloomberg.com/news/newsletters/2026-12-01/zoltan-pozsar-says-the-ai-trade-is-getting-tapered",
         "source": "Bloomberg Markets"
       },
       {
-        "title": "CoreWeave Kicks Off Sale of $4.3 Billion Loan Tied to Meta",
-        "link": "https://www.bloomberg.com/news/articles/2026-11-30/coreweave-kicks-off-sale-of-4-3-billion-chip-loan-tied-to-meta",
+        "title": "US Stocks Extend Tech-Driven Rally With Risk Appetite Revival",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-01/us-futures-rally-as-nvidia-s-surge-ripples-across-the-ai-complex",
         "source": "Bloomberg Markets"
       },
       {
-        "title": "Botswana Demands Budget Belt-Tightening Ahead of Ratings Visit",
-        "link": "https://www.bloomberg.com/news/articles/2026-11-30/botswana-demands-budget-belt-tightening-ahead-of-ratings-visit",
+        "title": "Chile Central Bank Chief Says She’ll Resign in February",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-01/chile-central-bank-chief-says-she-ll-resign-in-february",
         "source": "Bloomberg Markets"
       },
       {
-        "title": "Robusta Gains as Roasters Buy Dip and Farmers Hold Back Supply",
-        "link": "https://www.bloomberg.com/news/articles/2026-11-30/robusta-gains-as-roasters-buy-dip-and-farmers-hold-back-supply",
+        "title": "Two Trump-Linked Crypto Firms Soar After Restructuring Deal",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-01/two-trump-linked-crypto-firms-soar-after-ai-restructuring-deal",
         "source": "Bloomberg Markets"
       },
       {
-        "title": "India’s BPCL Plans to Raise $9 Billion Debt for New Refinery",
-        "link": "https://www.bloomberg.com/news/articles/2026-11-30/india-s-bpcl-plans-to-raise-9-billion-debt-for-new-refinery",
+        "title": "Stocks Climb as AI Trade Revival Spurs Bond Losses: Markets Wrap",
+        "link": "https://www.bloomberg.com/news/articles/2026-11-30/stock-market-today-dow-s-p-live-updates",
         "source": "Bloomberg Markets"
       },
       {
-        "title": "OPEC’s Survival Faces Two Tests After Fumbled Deal",
-        "link": "https://www.bloomberg.com/news/newsletters/2026-11-30/opec-s-survival-faces-two-tests-after-fumbled-deal",
+        "title": "Yen at Weakest Since July Puts Traders on Intervention Watch",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-01/yen-at-weakest-since-july-puts-traders-on-intervention-watch",
         "source": "Bloomberg Markets"
       },
       {
-        "title": "Tata Sons Advances Listing Amid Lawsuit",
-        "link": "https://www.bloomberg.com/news/videos/2026-11-30/tata-sons-advances-listing-amid-lawsuit-video",
+        "title": "US 10-Year Yield Tops 5% as Wagers on Fed Rate Hikes Mount",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-01/us-10-year-yield-rises-past-5-as-risk-assets-recover-oil-gains",
         "source": "Bloomberg Markets"
       },
       {
-        "title": "Chevron Starts Well in Surge of Oil Drilling Offshore Namibia",
-        "link": "https://www.bloomberg.com/news/articles/2026-11-30/chevron-starts-well-in-surge-of-oil-drilling-offshore-namibia",
+        "title": "Massive LA Storm Charged by El Niño Threatens Deadly Floods",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-01/massive-la-storm-fueled-by-el-nino-risks-deadly-floods-video",
         "source": "Bloomberg Markets"
       },
       {
-        "title": "Texas Stock Exchange Sets IPO Rules to Challenge NYSE and Nasdaq",
-        "link": "https://www.bloomberg.com/news/articles/2026-11-30/texas-stock-exchange-sets-ipo-rules-to-challenge-nyse-and-nasdaq",
+        "title": "NYC Approves Bonds to Raze and Rebuild Chelsea Public Housing",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-01/nyc-approves-bonds-to-raze-and-rebuild-chelsea-public-housing",
         "source": "Bloomberg Markets"
       }
     ],
     "tickers": {
       "NVDA": [
         {
-          "title": "Memory chip stocks Micron, SK Hynix, and Sandisk extend gains ahead of Huang hearings",
-          "link": "https://finance.yahoo.com/markets/article/micron-sk-hynix-sandisk-stocks-extend-gains-while-broadcom-bumps-nvidia-off-analyst-top-pick-list-144919765.html",
+          "title": "Nvidia can't have it both ways: Fmr. Trump official weighs in on Jensen Huang hearing",
+          "link": "https://finance.yahoo.com/video/nvidia-cant-have-it-both-ways-fmr-trump-official-weighs-in-on-jensen-huang-hearing-220826795.html",
           "source": "NVDA"
         },
         {
-          "title": "Tech moves higher as Anthropic stock extends gains, Nvidia stock slips: AlphaCheck",
-          "link": "https://finance.yahoo.com/markets/article/tech-moves-higher-as-anthropic-extends-gains-nvdia-stock-slips-alphacheck-144523932.html",
+          "title": "Nvidia plays nice: A closer look at the Cerebras deal, Jensen Huang, & more",
+          "link": "https://finance.yahoo.com/video/nvidia-plays-nice-a-closer-look-at-the-cerebras-deal-jensen-huang--more-213346108.html",
           "source": "NVDA"
         },
         {
-          "title": "Nvidia's Jensen Huang to face questioning from DC lawmakers",
-          "link": "https://finance.yahoo.com/video/nvidias-jensen-huang-to-face-questioning-from-dc-lawmakers-140824129.html",
+          "title": "Nvidia, Broadcom lead $500B rally as chips get their best start to December in nearly 30 years",
+          "link": "https://finance.yahoo.com/markets/article/nvidia-broadcom-lead-500b-rally-as-chips-get-their-best-start-to-december-in-nearly-30-years-211320709.html",
           "source": "NVDA"
         },
         {
-          "title": "Stock Market Today: Dow, Nasdaq Rise; Nvidia Slides Ahead Of Jensen Huang Testimony (Live Coverage)",
-          "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-nvidia-stock-jensen-huang-testimony/?src=A00220&yptr=yahoo",
+          "title": "The billionaire founder discount is real. Just ask Lululemon and Nvidia shareholders.",
+          "link": "https://finance.yahoo.com/markets/article/the-billionaire-founder-discount-is-real-just-ask-lululemon-and-nvidia-shareholders-200000394.html",
           "source": "NVDA"
         },
         {
-          "title": "6 Big Funds Sold Marvell Last Quarter. Should You Follow Them Before Earnings?",
-          "link": "https://www.tikr.com/blog/6-big-funds-sold-marvell-last-quarter-should-you-follow-them-before-earnings?ref=yahoofinance&tlnk=yf-261130-xjq92gg3",
+          "title": "Amazon's AI chip rival to Nvidia is coming in 2027: AWS CEO Matt Garman",
+          "link": "https://finance.yahoo.com/technology/article/amazons-ai-chip-rival-to-nvidia-is-coming-in-2027-aws-ceo-matt-garman-191533454.html",
           "source": "NVDA"
         }
       ],
       "MSFT": [
         {
-          "title": "7 Big Funds Bought Morgan Stanley Last Quarter, While 8 Sold. Who’s Right?",
-          "link": "https://www.tikr.com/blog/7-big-funds-bought-morgan-stanley-last-quarter-while-8-sold-whos-right?ref=yahoofinance&tlnk=yf-261130-qg2x74p5",
+          "title": "Jensen Huang faces Congress. Should you still bet on Nvidia?",
+          "link": "https://finance.yahoo.com/video/jensen-huang-faces-congress-should-you-still-bet-on-nvidia-170611407.html",
           "source": "MSFT"
         },
         {
-          "title": "Amazon Takes Aim at Microsoft Office With AI Workplace Apps",
-          "link": "https://finance.yahoo.com/technology/ai/articles/amazon-takes-aim-microsoft-office-142036369.html",
+          "title": "Stock Market Today: Dow Up, Nvidia Pops As Jensen Huang Says This; AI Play Offers Entry",
+          "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-nvidia-nvda-stock-jensen-huang/?src=A00220&yptr=yahoo",
           "source": "MSFT"
         },
         {
-          "title": "Amazon Challenges Microsoft and Google With New AI Office Apps",
-          "link": "https://finance.yahoo.com/technology/ai/articles/amazon-challenges-microsoft-google-ai-140651983.html",
+          "title": "AMD’s AI Growth Could Outrun Wall Street’s Forecasts",
+          "link": "https://finance.yahoo.com/technology/ai/articles/amd-ai-growth-could-outrun-214600050.html",
           "source": "MSFT"
         },
         {
-          "title": "IREN Sinks 50% in a Month, Nebius Down 47%, as Capital Markets Turn “More Selective”",
-          "link": "https://www.tikr.com/blog/iren-sinks-50-in-a-month-nebius-down-47-as-capital-markets-turn-more-selective?ref=yahoofinance&tlnk=yf-261130-vpvm76pp",
+          "title": "Is Jensen Huang Nvidia's biggest risk?",
+          "link": "https://finance.yahoo.com/video/is-jensen-huang-nvidias-biggest-risk-214435983.html",
           "source": "MSFT"
         },
         {
-          "title": "Prediction: Google’s Next Rally Is Just Getting Started",
-          "link": "https://247wallst.com/investing/2026/11/30/prediction-googles-next-rally-is-just-getting-started/",
+          "title": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 1 Pick.",
+          "link": "https://www.fool.com/investing/2026/12/01/ranking-the-best-magnificent-seven-stocks-to-buy-for-2027-here-s-my-no-1-pick/",
           "source": "MSFT"
         }
       ],
       "AAPL": [
         {
-          "title": "Stock Market Today: Dow, Nasdaq Rise; Nvidia Slides Ahead Of Jensen Huang Testimony (Live Coverage)",
-          "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-nvidia-stock-jensen-huang-testimony/?src=A00220&yptr=yahoo",
+          "title": "AI Will “Root Around the App Store,” Predicts Leopold Aschenbrenner. That’s a Risk for Apple Near All-Time Highs",
+          "link": "https://www.tikr.com/blog/ai-will-root-around-the-app-store-predicts-leopold-aschenbrenner-thats-a-risk-for-apple-near-all-time-highs?ref=yahoofinance&tlnk=yf-261201-46xw8v87",
           "source": "AAPL"
         },
         {
-          "title": "Is Apple Stock Still a Buy After Its 32% Run?",
-          "link": "https://www.fool.com/investing/2026/11/30/is-stock-still-a-buy-after-its-run/",
+          "title": "Apple vs. ASML Holding: Apple Generates More Than 10 Times ASML's Revenue. But Which Tech Giant Is Growing Faster?",
+          "link": "https://www.fool.com/coverage/charts/2026/12/01/apple-vs-asml-holding-apple-generates-more-than-10-times-asml-s-revenue-but-which-tech-giant-is-growing-faster/",
           "source": "AAPL"
         },
         {
-          "title": "What Has Apple Stopped Talking About?",
-          "link": "https://www.trefis.com/stock/aapl/articles/629737/what-has-apple-stopped-talking-about/2026-11-30",
+          "title": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 1 Pick.",
+          "link": "https://www.fool.com/investing/2026/12/01/ranking-the-best-magnificent-seven-stocks-to-buy-for-2027-here-s-my-no-1-pick/",
           "source": "AAPL"
         },
         {
-          "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-          "link": "https://finance.yahoo.com/technology/ai/articles/next-gen-cpu-startup-nuvacore-141143202.html",
+          "title": "Lionsgate, Stock Of The Day, Eyes Breakout On Earnings, Movie Momentum",
+          "link": "https://www.investors.com/research/ibd-stock-of-the-day/lion-stock-breakout-lionsgate-studios-earnings-momentum/?src=A00220&yptr=yahoo",
           "source": "AAPL"
         },
         {
-          "title": "Memory Costs Hand Apple 57% of U.S. Smartphone Shipments. That’s a Problem for Qualcomm",
-          "link": "https://www.tikr.com/blog/qualcomm-stock-apple-smartphone-share-memory-costs?ref=yahoofinance&tlnk=yf-261130-wghwmw3g",
+          "title": "Nvidia, Broadcom lead $500B rally as chips get their best start to December in nearly 30 years",
+          "link": "https://finance.yahoo.com/markets/article/nvidia-broadcom-lead-500b-rally-as-chips-get-their-best-start-to-december-in-nearly-30-years-211320709.html",
           "source": "AAPL"
         }
       ],
       "ASML": [
         {
-          "title": "ASML's Cash Generation Strengthens, But is the Growth Sustainable?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/asmls-cash-generation-strengthens-growth-122500655.html",
+          "title": "Apple vs. ASML Holding: Apple Generates More Than 10 Times ASML's Revenue. But Which Tech Giant Is Growing Faster?",
+          "link": "https://www.fool.com/coverage/charts/2026/12/01/apple-vs-asml-holding-apple-generates-more-than-10-times-asml-s-revenue-but-which-tech-giant-is-growing-faster/",
           "source": "ASML"
         },
         {
-          "title": "ASML's 2028 Sales Face 10% Cut Under Match Act, JPMorgan Says",
-          "link": "https://finance.yahoo.com/technology/articles/asml-2028-sales-face-10-110122354.html",
+          "title": "Gavin Baker Floated a Day When “Micron Just Goes Private.” Here’s the Math at 3.9x Earnings",
+          "link": "https://www.tikr.com/blog/gavin-baker-floated-a-day-when-micron-just-goes-private-heres-the-math-at-3-6x-earnings?ref=yahoofinance&tlnk=yf-261201-ppvfrvvw",
           "source": "ASML"
         },
         {
-          "title": "European stocks rise as tech rebound, Spain lift mood",
-          "link": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-gain-tech-boost-082125436.html",
+          "title": "TSMC vs ASML: which chip stock offers better value",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/tsmc-vs-asml-chip-stock-210104801.html",
           "source": "ASML"
         },
         {
-          "title": "3 AI Chip Equipment Stocks To Watch Beyond ASML",
-          "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-equipment-stocks-091041808.html",
+          "title": "ASML Holding (ENXTAM:ASML) Could See A 10% Revenue Hit By 2028",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/asml-holding-enxtam-asml-could-191343436.html",
           "source": "ASML"
         },
         {
-          "title": "Dutch Trade Minister: “The US Is Not the Boss of Veldhoven.” That’s Good News for ASML’s China Sales",
-          "link": "https://www.tikr.com/blog/dutch-trade-minister-the-us-is-not-the-boss-of-veldhoven-thats-good-news-for-asmls-china-sales?ref=yahoofinance&tlnk=yf-261127-j78q9rgp",
+          "title": "Nvidia Fallout Raises China Retaliation Risk. Here’s What to Monitor.",
+          "link": "https://www.barrons.com/articles/nvidia-fallout-china-retaliation-risk-f8617ebd?siteid=yhoof2&yptr=yahoo",
           "source": "ASML"
         }
       ],
       "SAP.DE": [
+        {
+          "title": "Cloud Momentum and Easing AI Disruption Concerns Drive SAP SE’s (SAP) Recovery",
+          "link": "https://finance.yahoo.com/technology/articles/cloud-momentum-easing-ai-disruption-163452384.html",
+          "source": "SAP.DE"
+        },
+        {
+          "title": "Cyber Monday and the fight inside the White House over Nvidia",
+          "link": "https://finance.yahoo.com/video/cyber-monday-and-the-fight-inside-the-white-house-over-nvidia-145728103.html",
+          "source": "SAP.DE"
+        },
         {
           "title": "SAP's Cloud Revenues Rise 25% in Q3: Can the Momentum Continue?",
           "link": "https://finance.yahoo.com/technology/ai/articles/saps-cloud-revenues-rise-25-110400382.html",
@@ -546,16 +551,6 @@
         {
           "title": "SAP Stock Puts AI Software Leaders On Watch",
           "link": "https://finance.yahoo.com/technology/ai/articles/sap-stock-puts-ai-software-191301798.html",
-          "source": "SAP.DE"
-        },
-        {
-          "title": "SAP Stocks Climb 2.06% Despite Confirmed Cybersecurity Incident",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/sap-stocks-climb-2-06-183155845.html",
-          "source": "SAP.DE"
-        },
-        {
-          "title": "SAP (XTRA:SAP) Is Planning To Cut 10,000 Jobs",
-          "link": "https://finance.yahoo.com/technology/ai/articles/sap-xtra-sap-planning-cut-181311391.html",
           "source": "SAP.DE"
         }
       ],
@@ -588,82 +583,82 @@
       ],
       "TSLA": [
         {
-          "title": "Tech moves higher as Anthropic stock extends gains, Nvidia stock slips: AlphaCheck",
-          "link": "https://finance.yahoo.com/markets/article/tech-moves-higher-as-anthropic-extends-gains-nvdia-stock-slips-alphacheck-144523932.html",
+          "title": "Tesla stock closes at a 5-month high, fueled by SpaceX merger talk",
+          "link": "https://finance.yahoo.com/markets/stocks/article/tesla-stock-closes-at-a-5-month-high-fueled-by-spacex-merger-talk-213246037.html",
           "source": "TSLA"
         },
         {
-          "title": "Tesla stock rises, SpaceX shares slip as merger talks advance",
-          "link": "https://finance.yahoo.com/markets/stocks/article/tesla-stock-rises-spacex-shares-slip-as-merger-talks-advance-135950990.html",
+          "title": "Jensen Huang faces Congress. Should you still bet on Nvidia?",
+          "link": "https://finance.yahoo.com/video/jensen-huang-faces-congress-should-you-still-bet-on-nvidia-170611407.html",
           "source": "TSLA"
         },
         {
-          "title": "Everyone is looking at Elon wrong",
-          "link": "https://finance.yahoo.com/video/everyone-looking-elon-wrong-120000040.html",
+          "title": "YF's Tesla Cybercab test ride was nearly flawless — besides one hiccup",
+          "link": "https://finance.yahoo.com/video/yfs-tesla-cybercab-test-ride-was-nearly-flawless--besides-one-hiccup-145343786.html",
           "source": "TSLA"
         },
         {
-          "title": "Elon Musk Is Barred From The Negotiations As SpaceX And Tesla Are Reportedly Nearing A $3.4 Trillion Merger. Here’s What A 20% Premium Would Mean For A 67-Year-Old With $400,000 In Tesla Stock",
-          "link": "https://247wallst.com/personal-finance/2026/11/30/elon-musk-is-barred-from-the-negotiations-as-spacex-and-tesla-are-reportedly-nearing-a-3-4-trillion-merger-heres-what-a-20-premium-would-mean-for-a-67-year-old-with-400000-in-tesla-stock/",
+          "title": "Elon Musk moves closer to consolidating his AI business empire",
+          "link": "https://finance.yahoo.com/technology/article/elon-musk-moves-closer-to-consolidating-his-ai-business-empire-110000098.html",
           "source": "TSLA"
         },
         {
-          "title": "Roblox upgraded, Progressive downgraded: Wall Street's top analyst calls",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/nike-downgraded-affirm-upgraded-wall-134559486.html",
+          "title": "Is Jensen Huang Nvidia's biggest risk?",
+          "link": "https://finance.yahoo.com/video/is-jensen-huang-nvidias-biggest-risk-214435983.html",
           "source": "TSLA"
         }
       ],
       "MU": [
         {
-          "title": "Memory chip stocks Micron, SK Hynix, and Sandisk extend gains ahead of Huang hearings",
-          "link": "https://finance.yahoo.com/markets/article/micron-sk-hynix-sandisk-stocks-extend-gains-while-broadcom-bumps-nvidia-off-analyst-top-pick-list-144919765.html",
+          "title": "Why is Nvidia stock up while Jensen Huang gets grilled in DC?",
+          "link": "https://finance.yahoo.com/video/why-is-nvidia-stock-up-while-jensen-huang-gets-grilled-in-dc-171334175.html",
           "source": "MU"
         },
         {
-          "title": "7 Big Funds Bought AT&T Last Quarter, While 9 Sold. Who’s Right?",
-          "link": "https://www.tikr.com/blog/7-big-funds-bought-att-last-quarter-while-9-sold-whos-right?ref=yahoofinance&tlnk=yf-261130-m8c9jxvw",
+          "title": "SK Hynix Soars 5%, Micron Up 6% on Record Korean Chip Exports and HBM Pricing",
+          "link": "https://www.tikr.com/blog/sk-hynix-soars-5-micron-up-6-on-record-korean-chip-exports-and-hbm-pricing?ref=yahoofinance&tlnk=yf-261201-jv3vhwxp",
           "source": "MU"
         },
         {
-          "title": "SanDisk Rallies 5% as KB Says AI Memory Demand Is Still Underestimated; Seagate Jumps 6%, Western Digital Gains 5%",
-          "link": "https://247wallst.com/investing/2026/11/30/sandisk-rallies-5-as-kb-says-ai-memory-demand-is-still-underestimated-seagate-jumps-6-western-digital-gains-5/",
+          "title": "Gavin Baker Floated a Day When “Micron Just Goes Private.” Here’s the Math at 3.9x Earnings",
+          "link": "https://www.tikr.com/blog/gavin-baker-floated-a-day-when-micron-just-goes-private-heres-the-math-at-3-6x-earnings?ref=yahoofinance&tlnk=yf-261201-ppvfrvvw",
           "source": "MU"
         },
         {
-          "title": "Memory Costs Hand Apple 57% of U.S. Smartphone Shipments. That’s a Problem for Qualcomm",
-          "link": "https://www.tikr.com/blog/qualcomm-stock-apple-smartphone-share-memory-costs?ref=yahoofinance&tlnk=yf-261130-wghwmw3g",
+          "title": "Stocks Climb Buoyed By AI Trade as Nvidia Gains on Report of Trump Admin Considering a Stake in the Company",
+          "link": "https://www.ibtimes.com/stocks-rise-ai-trade-nvidia-us-stake-report-3810381",
           "source": "MU"
         },
         {
-          "title": "Nvidia Soared on Monday, but Micron Could Outperform It in 2027",
-          "link": "https://www.fool.com/investing/2026/11/30/nvidia-soared-on-monday-but-micron-could-outperform-it-in-2027/",
+          "title": "Opinion: SemiAnalysis Sees a Shorter Chip Downturn After the “Worst Start” Since 1994. Nvidia Is the Test",
+          "link": "https://www.tikr.com/blog/prediction-semianalysis-sees-a-shorter-chip-downturn-after-the-worst-start-since-1994-nvidia-is-the-test?ref=yahoofinance&tlnk=yf-261201-42jp9fpq",
           "source": "MU"
         }
       ],
       "NKE": [
         {
-          "title": "Roblox upgraded, Progressive downgraded: Wall Street's top analyst calls",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/nike-downgraded-affirm-upgraded-wall-134559486.html",
+          "title": "Is Jensen Huang Nvidia's biggest risk?",
+          "link": "https://finance.yahoo.com/video/is-jensen-huang-nvidias-biggest-risk-214435983.html",
           "source": "NKE"
         },
         {
-          "title": "5 Big-Time Stocks Down About 70% From Their Highs. Here Is the Most Interesting One.",
-          "link": "https://www.fool.com/investing/2026/11/29/5-big-time-stocks-down-about-70-from-their-highs-here-is-the-most-interesting-one/",
+          "title": "Nike Now Yields 4.6%, but Its Latest Dividend Announcement Raises Concerns",
+          "link": "https://247wallst.com/investing/2026/12/01/nike-now-yields-4-6-but-its-latest-dividend-announcement-raises-concerns/",
           "source": "NKE"
         },
         {
-          "title": "JPMorgan Drops Stark Warning on Adidas, Puma Stocks",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-drops-stark-warning-adidas-142037277.html",
+          "title": "Cyber Monday was the biggest online shopping day of all time. Here's why.",
+          "link": "https://finance.yahoo.com/video/cyber-monday-was-the-biggest-online-shopping-day-of-all-time-heres-why-184823822.html",
           "source": "NKE"
         },
         {
-          "title": "For Nike, a comeback is a marathon and not a sprint",
-          "link": "https://www.cnn.com/2026/11/27/business/nike-comeback-turnaround-plan",
+          "title": "Dow Jones Industrial Average: Blue-Chip Stocks Look to Rebound After a Rough November",
+          "link": "https://247wallst.com/investing/2026/12/01/dow-jones-industrial-average-blue-chip-stocks-look-to-rebound-after-a-rough-november/",
           "source": "NKE"
         },
         {
-          "title": "Forget Walmart: Nike Has More to Lose From Vietnam’s Proposed Tariff of Up to 35%",
-          "link": "https://www.tikr.com/blog/forget-walmart-nike-has-more-to-lose-from-vietnams-proposed-tariff-of-up-to-35?ref=yahoofinance&tlnk=yf-261126-xh7cp5rc",
+          "title": "A 67-Year-Old With $1,250,000 in Nike, Clorox and Kimberly-Clark Collects $4,774 a Month in Dividends. How Safe Is Each Check?",
+          "link": "https://www.tikr.com/blog/a-67-year-old-with-1250000-in-nike-clorox-and-kimberly-clark-collects-5005-a-month-in-dividends-how-safe-is-each-check?ref=yahoofinancedividend&tlnk=yf-261201-mw9cg6c5",
           "source": "NKE"
         }
       ]
