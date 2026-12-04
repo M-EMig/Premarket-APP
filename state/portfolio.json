@@ -1,12 +1,6 @@
 {
-  "cash": 5063.768206519042,
+  "cash": 5909.963069923888,
   "positions": {
-    "MSFT": {
-      "shares": 1.8117088447887773,
-      "avg_price": 555.7999877929688,
-      "underwater": true,
-      "opened": "2026-11-05"
-    },
     "SAP.DE": {
       "shares": 4.8730759679227065,
       "avg_price": 206.64999389648438,
@@ -328,6 +322,14 @@
       "shares": 2.4287,
       "price": 405.7,
       "reason": "Analyst: BUY"
+    },
+    {
+      "time": "2026-12-04T04:59:37",
+      "side": "SELL",
+      "ticker": "MSFT",
+      "shares": 1.8117,
+      "price": 467.07,
+      "reason": "Stop-Loss"
     }
   ]
 }
