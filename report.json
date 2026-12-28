@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T11:20:48.699312",
+  "generated": "2026-12-28T12:49:56.855820",
   "mode": "report",
   "depot": {
     "value": 9647.618992173708,
@@ -153,10 +153,10 @@
     },
     {
       "ticker": "SAP.DE",
-      "price": 189.72000122070312,
-      "rsi": 54.32040518085861,
-      "drop20": -3.02596513362009,
-      "mom5": 5.94147826717486,
+      "price": 190.8800048828125,
+      "rsi": 49.7688847927134,
+      "drop20": -2.433037477860367,
+      "mom5": 4.112582467289805,
       "score": -1,
       "rec": "HOLD",
       "why": [
@@ -191,312 +191,312 @@
   "news": {
     "general": [
       {
-        "title": "Wohnungsbau: Diese vier Projekte muss die Bauministerin 2027 angehen",
-        "link": "https://www.handelsblatt.com/politik/deutschland/wohnungsbau-diese-vier-projekte-muss-die-bauministerin-2027-angehen/100275988.html",
+        "title": "+++ Ukraine-Krieg +++: Russland will an Neujahrs-Waffenruhe festhalten",
+        "link": "https://www.handelsblatt.com/politik/international/ukraine-russland-will-an-neujahrs-waffenruhe-festhalten/27982126.html",
         "source": "Handelsblatt Schlagzeilen"
       },
       {
-        "title": "Inmitten eines Machtkampfs: Eisenkot trifft Netanjahu inmitten politischer Spannungen",
-        "link": "https://www.handelsblatt.com/politik/international/inmitten-eines-machtkampfs-eisenkot-trifft-netanjahu-inmitten-politischer-spannungen/100280233.html",
+        "title": "Konflikt in der Karibik: Trumps nächste Front: Was wollen die USA in Kuba erreichen?",
+        "link": "https://www.handelsblatt.com/politik/international/konflikt-in-der-karibik-trumps-naechste-front-was-wollen-die-usa-in-kuba-erreichen/100280570.html",
         "source": "Handelsblatt Schlagzeilen"
       },
       {
-        "title": "Weihnachtliche Feuerpause: Moskau beklagt Verstöße der Ukraine gegen Feuerpause",
-        "link": "https://www.handelsblatt.com/politik/international/weihnachtliche-feuerpause-moskau-beklagt-verstoesse-der-ukraine-gegen-feuerpause/100280183.html",
+        "title": "Gewerkschaft verfehlt Mehrheit: Rückschlag bei Tarifeinigung für Lufthansa-Flugbegleiter",
+        "link": "https://www.handelsblatt.com/politik/deutschland/gewerkschaft-verfehlt-mehrheit-rueckschlag-bei-tarifeinigung-fuer-lufthansa-flugbegleiter/100280642.html",
         "source": "Handelsblatt Schlagzeilen"
       },
       {
-        "title": "Bitte noch fünf Minuten: Draußen dunkel, drinnen müde: Schlafen wir im Winter länger?",
-        "link": "https://www.handelsblatt.com/technik/forschung-innovation/bitte-noch-fuenf-minuten-draussen-dunkel-drinnen-muede-schlafen-wir-im-winter-laenger/100280229.html",
+        "title": "Gerichtsurteil: Ex-Vorstandschef von Fresenius erringt Etappensieg im Streit um Millionen-Boni",
+        "link": "https://www.handelsblatt.com/unternehmen/industrie/fresenius-ex-vorstandschef-erringt-etappensieg-im-streit-um-millionen-boni/100280600.html",
         "source": "Handelsblatt Schlagzeilen"
       },
       {
-        "title": "Gesundheit: Weiter Rätselraten zu Mers-Fällen - Virologe: keine Panik",
-        "link": "https://www.handelsblatt.com/technik/forschung-innovation/gesundheit-weiter-raetselraten-zu-mers-faellen-virologe-keine-panik/100280228.html",
+        "title": "Luftfahrt: Lufthansa-Kabinenpersonal lässt Tarifpaket scheitern",
+        "link": "https://www.handelsblatt.com/unternehmen/industrie/luftfahrt-lufthansa-kabinenpersonal-laesst-tarifpaket-scheitern/100280636.html",
         "source": "Handelsblatt Schlagzeilen"
       },
       {
-        "title": "M&A-Markt: Das Jahr der Übernahmen – Was Experten 2027 für Deutschland erwarten",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/ma-markt-das-jahr-der-uebernahmen-was-experten-fuer-deutschland-erwarten/100274044.html",
+        "title": "Arbeitsmarkt: Kosten für Arbeitslosigkeit 2025 stark gestiegen",
+        "link": "https://www.handelsblatt.com/politik/deutschland/arbeitsmarkt-kosten-fuer-arbeitslosigkeit-2025-stark-gestiegen/100280631.html",
         "source": "Handelsblatt Schlagzeilen"
       },
       {
-        "title": "+++ Nahost-Konflikt +++: Iran zerstört US-Seedrohne in Straße von Hormus",
-        "link": "https://www.handelsblatt.com/politik/international/nahost-konflikt-iran-meldet-erneute-explosionen-an-tankern/100136895.html",
+        "title": "Raketen auf Havanna: US-Militär hat Kuba angegriffen – Sorge vor weiteren Schritten",
+        "link": "https://www.handelsblatt.com/politik/international/usa-us-militaer-hat-kuba-angegriffen-sorge-vor-weiteren-schritten/100280550.html",
         "source": "Handelsblatt Schlagzeilen"
       },
       {
-        "title": "Nikkei und Topix: Börsen in Japan und China im Minus – Techwerte belasten",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-und-topix-boersen-in-japan-und-china-im-minus-techwerte-belasten/100280225.html",
+        "title": "Dax aktuell: Sechster Gewinntag in Folge? Dax gibt Tagesplus wieder her",
+        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-sechster-gewinntag-in-folge-dax-gibt-tagesplus-wieder-her/100280554.html",
         "source": "Handelsblatt Schlagzeilen"
       },
       {
-        "title": "Regierungsbildung in Berlin: Linke Eralp sieht bei Koalitionsgesprächen noch große Hürde",
-        "link": "https://www.handelsblatt.com/politik/deutschland/regierungsbildung-in-berlin-linke-eralp-sieht-bei-koalitionsgespraechen-noch-grosse-huerde/100280215.html",
+        "title": "+++ Newsblog USA +++: Kubanischer Präsident bezeichnet US-Angriff als „völlig ungerechtfertigt“",
+        "link": "https://www.handelsblatt.com/politik/international/usa-kubas-praesident-haelt-us-angriff-fuer-voellig-ungerechtfertigt/29669594.html",
         "source": "Handelsblatt Schlagzeilen"
       },
       {
-        "title": "Kolumne „Inside America“: U-Bahn-Gewalt in New York – niemals den Blickkontakt suchen",
-        "link": "https://www.handelsblatt.com/meinung/kolumnen/kolumne-inside-america-u-bahn-gewalt-in-new-york-niemals-den-blickkontakt-suchen/100278142.html",
+        "title": "Waffenlieferungen: Sprunghafter Anstieg der Rüstungsexporte auf Rekordhöhe",
+        "link": "https://www.handelsblatt.com/politik/deutschland/waffenlieferungen-sprunghafter-anstieg-der-ruestungsexporte-auf-rekordhoehe/100280498.html",
         "source": "Handelsblatt Schlagzeilen"
       },
       {
-        "title": "+++ Ukraine-Krieg +++: Ukrainisches Militär meldet viele Gefechte trotz Waffenruhe",
-        "link": "https://www.handelsblatt.com/politik/international/ukraine-ukrainisches-militaer-meldet-viele-gefechte-trotz-waffenruhe/27982126.html",
+        "title": "Sozialkosten: Kosten für Arbeitslosigkeit 2025 stark gestiegen",
+        "link": "https://www.handelsblatt.com/politik/deutschland/sozialkosten-kosten-fuer-arbeitslosigkeit-2025-stark-gestiegen/100280633.html",
         "source": "Handelsblatt Schlagzeilen"
       },
       {
-        "title": "Gesundheit: Lichtblick bei Post-Covid: 94 Studien zeigen, wann die Beschwerden nachlassen",
-        "link": "https://www.handelsblatt.com/technik/medizin/post-covid-94-studien-zeigen-wann-die-beschwerden-nachlassen/100279696.html",
+        "title": "Energiewende: Der Iran-Krieg bremst den Ölverbrauch der Deutschen drastisch – ein langfristiger Trend?",
+        "link": "https://www.handelsblatt.com/unternehmen/energie/energie-iran-krieg-bremst-oel-und-gasverbrauch-in-deutschland/100273113.html",
         "source": "Handelsblatt Schlagzeilen"
       },
       {
-        "title": "Großbritannien: Diese britische TV-Show ist das Gegenteil von Schadenfreude",
-        "link": "https://www.handelsblatt.com/meinung/kommentare/grossbritannien-diese-britische-tv-show-ist-das-gegenteil-von-schadenfreude/100277667.html",
+        "title": "Geldanlage: Nachgerechnet: So hoch ist der Steuervorteil beim Altersvorsorgedepot wirklich",
+        "link": "https://www.handelsblatt.com/finanzen/steuern-recht/steuern/rente-wann-sich-das-altersvorsorgedepot-steuerlich-besonders-lohnt/100268247.html",
         "source": "Handelsblatt Schlagzeilen"
       },
       {
-        "title": "Verkehrssicherheit: China setzt Touchscreens im Auto Grenzen",
-        "link": "https://www.handelsblatt.com/politik/deutschland/verkehrssicherheit-china-setzt-touchscreens-im-auto-grenzen/100280220.html",
+        "title": "Serbien: Von Studentenbewegung unterstützt: Radomir Saicic gewinnt Präsidentschaftswahl",
+        "link": "https://www.handelsblatt.com/video/politik/serbien-von-studentenbewegung-unterstuetzt-radomir-saicic-gewinnt-praesidentschaftswahl/100280623.html",
         "source": "Handelsblatt Schlagzeilen"
       },
       {
-        "title": "Autoindustrie: Das sind die Auto-Neuheiten im Jahr 2027",
-        "link": "https://www.handelsblatt.com/mobilitaet/motor/auto-neuheiten-2027-diese-neuen-modelle-warten-im-neuen-jahr/100272999.html",
+        "title": "Konflikt: Eskalation in Kuba: US-Militär greift an - Trump warnt",
+        "link": "https://www.handelsblatt.com/politik/international/konflikt-eskalation-in-kuba-us-militaer-greift-an-trump-warnt/100280556.html",
         "source": "Handelsblatt Schlagzeilen"
       },
       {
-        "title": "Technologiekonflikt: China droht den USA im Chipstreit erneut mit Gegenmaßnahmen",
-        "link": "https://www.handelsblatt.com/politik/deutschland/technologiekonflikt-china-droht-den-usa-im-chipstreit-erneut-mit-gegenmassnahmen/100280211.html",
+        "title": "Langes Wochenende: Neujahrsverkehr: Auf diesen Autobahnen drohen lange Staus",
+        "link": "https://www.handelsblatt.com/mobilitaet/motor/langes-wochenende-neujahrsverkehr-auf-diesen-autobahnen-drohen-lange-staus/100280617.html",
         "source": "Handelsblatt Schlagzeilen"
       },
       {
-        "title": "Steuern: So viel Geld haben Steuerzahler 2027 weniger in der Tasche",
-        "link": "https://www.handelsblatt.com/politik/deutschland/steuern-so-viel-geld-haben-steuerzahler-2027-weniger-in-der-tasche/100279003.html",
+        "title": "Stabiler und mobiler: Rücken stärken, Schmerzen vermeiden: 3 Übungen für zu Hause",
+        "link": "https://www.handelsblatt.com/technik/medizin/stabiler-und-mobiler-ruecken-staerken-schmerzen-vermeiden-3-uebungen-fuer-zu-hause/100280613.html",
         "source": "Handelsblatt Schlagzeilen"
       },
       {
-        "title": "Schwarz-rote Koalition: Reiche zu Reformen: „Erwartung noch einmal gestiegen“",
-        "link": "https://www.handelsblatt.com/politik/deutschland/schwarz-rote-koalition-reiche-zu-reformen-erwartung-noch-einmal-gestiegen/100280207.html",
+        "title": "Perfektion: Wir sind gut genug – Ein Plädoyer für das Unvollkommene",
+        "link": "https://www.handelsblatt.com/arts_und_style/mensch-warum-wir-aufhoeren-sollten-nach-perfektion-zu-streben/100278955.html",
         "source": "Handelsblatt Schlagzeilen"
       },
       {
-        "title": "Raumfahrt: China will 2027 neue Mondlandefähre testen",
-        "link": "https://www.handelsblatt.com/technik/forschung-innovation/raumfahrt-china-will-2027-neue-mondlandefaehre-testen/100280206.html",
+        "title": "KI-Agenten: KI sollte für mich arbeiten – jetzt spricht sie mit meinem Kind",
+        "link": "https://www.handelsblatt.com/technik/ki/ki-warum-ich-meinem-digitalen-assistenten-bewusst-grenzen-setze/100273690.html",
         "source": "Handelsblatt Schlagzeilen"
       },
       {
-        "title": "Ermüdung erkennbar?: Sekundenschlaf am Steuer: Kippt Gericht Führerscheinentzug?",
-        "link": "https://www.handelsblatt.com/mobilitaet/motor/ermuedung-erkennbar-sekundenschlaf-am-steuer-kippt-gericht-fuehrerscheinentzug/100280205.html",
+        "title": "Vermögen: Statt Schenkung: Warum Sie Ihren Kindern die Immobilien verkaufen sollten",
+        "link": "https://www.handelsblatt.com/finanzen/steuern-recht/steuern/vermoegen-wie-eltern-bei-der-uebertragung-von-immobilien-steuern-sparen-koennen/100171196.html",
         "source": "Handelsblatt Schlagzeilen"
       },
       {
-        "title": "Gebrauchtwagen-Check: Gut und günstig: Der Audi Q8 E-tron als Gebrauchter",
-        "link": "https://www.handelsblatt.com/mobilitaet/motor/gebrauchtwagen-check-gut-und-guenstig-der-audi-q8-e-tron-als-gebrauchter/100280202.html",
+        "title": "Autobauer: Michael Leiters steht bei Porsche vor dem härtesten Jahr seiner Sanierung",
+        "link": "https://www.handelsblatt.com/unternehmen/industrie/porsche-michael-leiters-steht-vor-dem-haertesten-jahr-seiner-sanierung/100272969.html",
         "source": "Handelsblatt Schlagzeilen"
       },
       {
-        "title": "Feuerwerk zum Jahreswechsel: Böller, Raketen und Co: Kennen Sie diese Silvesterregeln?",
-        "link": "https://www.handelsblatt.com/finanzen/steuern-recht/feuerwerk-zum-jahreswechsel-boeller-raketen-und-co-kennen-sie-diese-silvesterregeln/100280200.html",
+        "title": "Immobilien: Neuer Energieausweis kommt: Was Hauseigentümer wissen sollten",
+        "link": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-was-eigentuemer-ab-2027-beim-energieausweis-beachten-muessen/100274393.html",
         "source": "Handelsblatt Schlagzeilen"
       },
       {
-        "title": "Sprachmodelle: Sogar bei Notfällen: KI knickt bei Widerworten schnell ein",
-        "link": "https://www.handelsblatt.com/technik/forschung-innovation/sprachmodelle-sogar-bei-notfaellen-ki-knickt-bei-widerworten-schnell-ein/100280198.html",
+        "title": "Gastkommentar: Was die Lebenshaltungskosten trotz multipler Krisen senkt",
+        "link": "https://www.handelsblatt.com/meinung/gastbeitraege/gastkommentar-was-die-lebenshaltungskosten-trotz-multipler-krisen-senkt/100277108.html",
         "source": "Handelsblatt Schlagzeilen"
       },
       {
-        "title": "Konjunkturprognosen: Rocklänge oder High Heels als Anzeichen der Wirtschaftslage?",
-        "link": "https://www.handelsblatt.com/politik/deutschland/konjunkturprognosen-rocklaenge-oder-high-heels-als-anzeichen-der-wirtschaftslage/100280195.html",
+        "title": "Weniger Elektroschrott: Recht auf Reparatur vielen noch unbekannt",
+        "link": "https://www.handelsblatt.com/politik/deutschland/weniger-elektroschrott-recht-auf-reparatur-vielen-noch-unbekannt/100280605.html",
         "source": "Handelsblatt Schlagzeilen"
       },
       {
-        "title": "Tages- und Festgeld: Steigende Zinsen – Gute Zeiten für Sparerinnen und Sparer",
-        "link": "https://www.handelsblatt.com/politik/deutschland/tages-und-festgeld-steigende-zinsen-gute-zeiten-fuer-sparerinnen-und-sparer/100280193.html",
+        "title": "Golden Visa: Griechenland lockt Immobilienkäufer aus der Türkei mit Reisefreiheit im Schengenraum",
+        "link": "https://www.handelsblatt.com/politik/international/migration-warum-immer-mehr-tuerken-in-griechische-immobilien-investieren/100277182.html",
         "source": "Handelsblatt Schlagzeilen"
       },
       {
-        "title": "Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-25/in-a-year-of-runaway-inflation-oil-prices-cool-video",
+        "title": "US Launches ‘Precision Strike’ on Cuban Shipyard",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-28/us-launches-precision-strike-on-cuban-shipyard-video",
         "source": "Bloomberg Markets"
       },
       {
-        "title": "China’s Central Bank Flags Bond-Market Risks After Yields Slide",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide",
+        "title": "US Futures Fall as China Chip Curbs, Cuba Strike Hit Sentiment",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-28/us-stock-futures-drop-as-china-curbs-cuba-strike-hit-sentiment",
         "source": "Bloomberg Markets"
       },
       {
-        "title": "Stubb Says Finland Shot Down a Likely Russian Missile This Week",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-25/stubb-says-finland-shot-down-a-likely-russian-missile-this-week",
+        "title": "Dollar Gains, Equity Futures Fall as US Hits Cuba: Markets Wrap",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
         "source": "Bloomberg Markets"
       },
       {
-        "title": "Shake Shack Founder Danny Meyer: How Beef Is Sourced Around the World",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-25/shake-shack-founder-danny-meyer-how-beef-is-sourced-around-the-world",
+        "title": "South Africa Condemns US Attack on Cuba, Calls for UN Meeting",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-28/south-africa-condemns-us-attack-on-cuba-calls-for-un-meeting",
         "source": "Bloomberg Markets"
       },
       {
-        "title": "Danny Meyer on How Shake Shack Saved Eleven Madison Park",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-25/danny-meyer-on-how-shake-shack-saved-eleven-madison-park-my2uizv1",
+        "title": "Charley Ellis on Investing Errors",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-28/charley-ellis-on-investing-errors-video",
         "source": "Bloomberg Markets"
       },
       {
-        "title": "Danny Meyer on How Shake Shack Saved Eleven Madison Park",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-25/danny-meyer-on-how-shake-shack-saved-eleven-madison-park",
+        "title": "Banco Guayaquil Braces for Loan Losses as El Niño Pounds Ecuador",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-28/banco-guayaquil-braces-for-loan-losses-as-el-nino-pounds-ecuador",
         "source": "Bloomberg Markets"
       },
       {
-        "title": "Shake Shake's Danny Meyer Tells Us How to Build a Restaurant Brand",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-25/shake-shake-s-danny-meyer-tells-us-how-to-build-a-restaurant-brand",
+        "title": "US Strikes Cuban Military Sites: What Comes Next?",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-28/us-strikes-cuban-military-sites-what-comes-next-video",
         "source": "Bloomberg Markets"
       },
       {
-        "title": "Odd Lots: Danny Meyer on Scaling Up Restaurants (Podcast)",
-        "link": "https://www.bloomberg.com/news/audio/2026-12-25/odd-lots-danny-meyer-on-scaling-up-restaurants-podcast",
+        "title": "CLO Market’s ‘Next Version’ Fueled by Wall Street-Backed Startup",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-28/clo-market-s-next-version-fueled-by-wall-street-backed-startup",
         "source": "Bloomberg Markets"
       },
       {
-        "title": "Russia Reopens Crimea Bridge to Passenger Cars on Temporary Plan",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-25/russia-reopens-crimea-bridge-to-passenger-cars-on-temporary-plan",
+        "title": "US Strike on Cuba Sends Dollar Higher, Equity Futures Lower",
+        "link": "https://www.bloomberg.com/news/newsletters/2026-12-28/us-strike-on-cuba-sends-dollar-higher-equity-futures-lower",
         "source": "Bloomberg Markets"
       },
       {
-        "title": "China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-25/china-stocks-erase-rally-sparked-by-authorities-rare-midday-vow",
+        "title": "Cuba Strike and AI Chip Curbs Send Emerging-Market Stocks Lower",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-28/cuba-strike-and-ai-chip-curbs-send-emerging-market-stocks-lower",
         "source": "Bloomberg Markets"
       },
       {
-        "title": "Japan to Cut 2-Year Sales, Boost Retail Bonds For FY 2027",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-25/japan-to-cut-2-year-sales-boost-retail-bonds-for-fiscal-2027",
+        "title": "Dollar Advances as US Strike on Cuba Triggers Haven Demand",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-28/dollar-extends-gain-as-us-strike-on-cuba-triggers-haven-demand",
         "source": "Bloomberg Markets"
       },
       {
-        "title": "Japan Stock Foreign Inflows Set for 13-Year High in 2026",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-24/japan-stock-foreign-inflows-set-for-13-year-high-in-2026",
+        "title": "Megaspeed Charged in Singapore Probe of Nvidia Diversion",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-28/megaspeed-charged-in-singapore-probe-of-nvidia-diversion-video",
         "source": "Bloomberg Markets"
       },
       {
-        "title": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended",
+        "title": "Trump Says US Launched ‘Precision Strike’ Against Cuba",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-28/trump-says-us-launched-precision-strike-against-cuba-video",
         "source": "Bloomberg Markets"
       },
       {
-        "title": "Bloomberg News Now",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-news-now-video-my1zl6as",
+        "title": "Why We're Still Learning From Perry Mehrling (1959-2026)",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-28/why-we-re-still-learning-from-perry-mehrling-1959-2026",
         "source": "Bloomberg Markets"
       },
       {
-        "title": "Rare-Earth Stocks Rebound as Trump Vows to Sign Chip Curbs Bill",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-24/rare-earth-stocks-retreat-after-us-china-trade-truce-extension",
+        "title": "Odd Lots: Why We’re Still Learning From Perry Mehrling (Podcast)",
+        "link": "https://www.bloomberg.com/news/audio/2026-12-28/odd-lots-why-we-re-still-learning-from-perry-mehrling-podcast",
         "source": "Bloomberg Markets"
       }
     ],
     "tickers": {
       "NVDA": [
         {
-          "title": "$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.",
-          "link": "https://www.ibtimes.com/savings-account-outperformed-bitcoin-gold-nvidia-2026-3811217",
+          "title": "Berkshire Hathaway Is Closing Out the Year Near an All-Time High. Here’s What Could Power the Stock in 2027.",
+          "link": "https://www.fool.com/investing/2026/12/28/berkshire-hathaway-is-closing-out-the-year-near-an-all-time-high-here-s-what-could-power-the-stock-in-2027/",
           "source": "NVDA"
         },
         {
-          "title": "4 Stocks With Over 50% Upside to Buy Before 2027, According to Wall Street",
-          "link": "https://www.fool.com/investing/2026/12/25/4-stocks-with-50-upside-buy-before-2027-wall-street/",
+          "title": "Mizuho’s Klein shares his top tech stock picks and avoids for 2027",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/mizuho-jordan-klein-shares-top-122404632.html",
           "source": "NVDA"
         },
         {
-          "title": "Here's How Much McDonald's Stock You Would Need to Collect $1,200 in Dividends in 2027",
-          "link": "https://www.fool.com/investing/2026/12/25/here-s-how-much-mcdonald-s-stock-you-would-need-to-collect-usd1-200-in-dividends-in-2027/",
+          "title": "Stocks hit after strikes on Cuba, US chip export ban",
+          "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-sink-trump-allow-024553679.html",
           "source": "NVDA"
         },
         {
-          "title": "Nvidia and Micron Can't Make AI Chips Without These 2 Growth Stocks. Here's Why They Could Soar in 2027.",
-          "link": "https://www.fool.com/investing/2026/12/25/nvidia-and-micron-can-t-make-ai-chips-without-these-2-growth-stocks-here-s-why-they-could-soar-in-2027/",
+          "title": "Prediction: Vistra's Amazon Deal Could Start Changing the Story in 2027.",
+          "link": "https://www.fool.com/investing/2026/12/28/prediction-vistras-amazon-deal-could-start-changing-the-story-in-2027/",
           "source": "NVDA"
         },
         {
-          "title": "2 Artificial Intelligence (AI) Stocks With Over 50% Upside, According to Wall Street",
-          "link": "https://www.fool.com/investing/2026/12/25/artificial-intelligence-ai-stocks-with-upside-wall-street-nvidia-marvell/",
+          "title": "Is Sandisk Too Late to Buy After Its 195% Run in 2026?",
+          "link": "https://www.fool.com/investing/2026/12/28/is-sandisk-too-late-to-buy-after-its-195-run-in-2026/",
           "source": "NVDA"
         }
       ],
       "MSFT": [
         {
-          "title": "$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.",
-          "link": "https://www.ibtimes.com/savings-account-outperformed-bitcoin-gold-nvidia-2026-3811217",
+          "title": "OpenAI's AI agents held a virtual wedding, made a 'daughter'",
+          "link": "https://finance.yahoo.com/video/openais-ai-agents-held-virtual-120000007.html",
           "source": "MSFT"
         },
         {
-          "title": "Bad News for Anthropic: Open Source Trails the Frontier by Only “2 to 5 Months,” per Hugging Face’s CEO",
-          "link": "https://www.tikr.com/blog/bad-news-for-anthropic-open-source-trails-the-frontier-by-only-2-to-5-months-per-hugging-faces-ceo?ref=yahoofinance&tlnk=yf-261225-f74hwffx",
+          "title": "Salesforce Suffers 40% Year-to-Date Downturn: Multiple Analysts Express Conviction That 90% Gains Emerge From Here",
+          "link": "https://247wallst.com/investing/2026/12/28/salesforce-suffers-40-year-to-date-downturn-multiple-analysts-express-conviction-that-90-gains-emerge-from-here/",
           "source": "MSFT"
         },
         {
-          "title": "1 \"Magnificent Seven\" Stock to Buy Ahead of 2027, and 1 to Sell",
-          "link": "https://www.fool.com/investing/2026/12/25/1-magnificent-seven-stock-buy-ahead-of-2027-1-to-sell/",
+          "title": "3 Magnificent Seven Stocks to Buy Before 2027 (And 1 to Avoid)",
+          "link": "https://www.fool.com/investing/2026/12/28/3-magnificent-seven-stocks-to-buy-before-2027-and-1-to-avoid/",
           "source": "MSFT"
         },
         {
-          "title": "3 Ways a 78-Year-Old Can Cut the Risk in $800,000 of Microsoft Bought in 1996 Without Selling It and Handing the Kids a Tax Bill the Step-Up Would Have Erased",
-          "link": "https://247wallst.com/personal-finance/2026/12/25/3-ways-a-78-year-old-can-cut-the-risk-in-800000-of-microsoft-bought-in-1996-without-selling-it-and-handing-the-kids-a-tax-bill-the-step-up-would-have-erased/",
+          "title": "US Strike On Cuba Weighs On Stocks — NVDA, SMCI, MSFT, SKHY In Focus",
+          "link": "https://stocktwits.com/news-articles/markets/equity/us-strike-cuba-weighs-on-stocks-nvda-smci-msft-skhy-focus/cNdMk7bRa98",
           "source": "MSFT"
         },
         {
-          "title": "Michael Burry: Oracle Did Something That “Could Be Catastrophically Stupid.” Its OpenAI-Heavy Backlog Is the Problem",
-          "link": "https://www.tikr.com/blog/michael-burry-oracle-did-something-that-could-be-catastrophically-stupid-its-openai-heavy-backlog-is-the-problem?ref=yahoofinance&tlnk=yf-261225-jwxf93c3",
+          "title": "Anthropic Is “the Riskiest Superintelligence Company,” per David Sacks. That’s a Problem for Its Valuation",
+          "link": "https://www.tikr.com/blog/anthropic-is-the-riskiest-superintelligence-company-per-david-sacks-thats-a-problem-for-its-valuation?ref=yahoofinance&tlnk=yf-261228-vm64vv65",
           "source": "MSFT"
         }
       ],
       "AAPL": [
         {
-          "title": "$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.",
-          "link": "https://www.ibtimes.com/savings-account-outperformed-bitcoin-gold-nvidia-2026-3811217",
+          "title": "Lamborghini sells 10,000+ cars a year: Why its CEO says no to EVs",
+          "link": "https://finance.yahoo.com/video/lamborghini-sells-10-000-cars-110000294.html",
           "source": "AAPL"
         },
         {
-          "title": "1 \"Magnificent Seven\" Stock to Buy Ahead of 2027, and 1 to Sell",
-          "link": "https://www.fool.com/investing/2026/12/25/1-magnificent-seven-stock-buy-ahead-of-2027-1-to-sell/",
+          "title": "Mizuho’s Klein shares his top tech stock picks and avoids for 2027",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/mizuho-jordan-klein-shares-top-122404632.html",
           "source": "AAPL"
         },
         {
-          "title": "Prediction: A $12,000 Investment in Apple Now Will Be Worth This Much by the End of 2027",
-          "link": "https://www.fool.com/investing/2026/12/24/prediction-a-usd12-000-investment-in-apple-now-will-be-worth-this-much-by-the-end-of-2027/",
+          "title": "3 Magnificent Seven Stocks to Buy Before 2027 (And 1 to Avoid)",
+          "link": "https://www.fool.com/investing/2026/12/28/3-magnificent-seven-stocks-to-buy-before-2027-and-1-to-avoid/",
           "source": "AAPL"
         },
         {
-          "title": "Apple's New Way to Pay for an iPhone Could Keep Upgrades Coming in 2027",
-          "link": "https://www.fool.com/investing/2026/12/24/apple-s-new-way-to-pay-for-an-iphone-could-keep-upgrades-coming-in-2027/",
+          "title": "Apple Beats Nvidia In AI’s Biggest Year — Dan Niles Says AI Stocks Could Hit A ‘Rough’ Patch In Q1 2027 Before The Rebound",
+          "link": "https://stocktwits.com/news-articles/markets/equity/apple-beats-nvidia-2026-dan-niles-ai-stocks-hit-rough-patch-in-q1-2027-before-the-rebound/cNdMhe0Ra9g",
           "source": "AAPL"
         },
         {
-          "title": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War.",
-          "link": "https://www.fool.com/investing/2026/12/24/not-nvidia-not-broadcom-this-stock-gets-paid-either-way-in-the-ai-chip-war/",
+          "title": "Zacks Investment Ideas feature highlights: MP Materials, Delek US, General Motors and Apple",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-060900546.html",
           "source": "AAPL"
         }
       ],
       "ASML": [
         {
-          "title": "The Chip Bill Means “a 10 to 20 Percent Revenue Impact” to ASML. Its 30% DUV Expansion Says Otherwise. Who’s Right?",
-          "link": "https://www.tikr.com/blog/the-chip-bill-means-a-10-to-20-percent-revenue-impact-to-asml-its-30-duv-expansion-says-otherwise-whos-right?ref=yahoofinance&tlnk=yf-261225-62p93h7x",
+          "title": "European shares inch up as energy gains offset chip concerns",
+          "link": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-muted-energy-gains-082649144.html",
           "source": "ASML"
         },
         {
-          "title": "5 Best Long-Term Stocks To Buy According to English Capital Management",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/5-best-long-term-stocks-034302708.html",
+          "title": "3 Chip Stocks Tied To Non China AI Demand After New US Export Curbs",
+          "link": "https://finance.yahoo.com/technology/ai/articles/3-chip-stocks-tied-non-010526936.html",
           "source": "ASML"
         },
         {
-          "title": "5 Stocks That Will Make You Rich Over the Next 5 Years",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-rich-over-next-021021479.html",
+          "title": "How Investors Are Reacting To ASML (ENXTAM:ASML) Tighter China Chip Export Rules",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/investors-reacting-asml-enxtam-asml-231202160.html",
           "source": "ASML"
         },
         {
-          "title": "Explainer-Here's what's in the China chip curbs bill Trump will sign",
-          "link": "https://finance.yahoo.com/news/explainer-tougher-curbs-ai-chip-185447554.html",
+          "title": "Trump won't sign chip export control bill, saying it 'does serious damage' to US-China relations",
+          "link": "https://finance.yahoo.com/markets/article/trump-wont-sign-chip-export-control-bill-saying-it-does-serious-damage-to-us-china-relations-221512574.html",
           "source": "ASML"
         },
         {
-          "title": "ASML Plans Lobbying Blitz to Protect $100 Million Chipmaking Machines in China",
-          "link": "https://finance.yahoo.com/technology/articles/asml-plans-lobbying-blitz-protect-173730419.html",
+          "title": "Congress Unanimously Passes Sweeping China Chip Crackdown, Drawing Europe’s Ire: ‘Unnecessary And Ill-Advised’",
+          "link": "https://finance.yahoo.com/economy/policy/articles/congress-unanimously-passes-sweeping-china-190004193.html",
           "source": "ASML"
         }
       ],
@@ -556,82 +556,82 @@
       ],
       "TSLA": [
         {
-          "title": "$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.",
-          "link": "https://www.ibtimes.com/savings-account-outperformed-bitcoin-gold-nvidia-2026-3811217",
+          "title": "Wall Street Expects About 479,600 Tesla Deliveries. Here’s What It Would Take for a Record Year",
+          "link": "https://247wallst.com/investing/2026/12/28/wall-street-expects-about-479600-tesla-deliveries-heres-what-it-would-take-for-a-record-year/",
           "source": "TSLA"
         },
         {
-          "title": "Tesla “Has Not Assumed Product Liability” for Privately Owned Cybercabs, per Jim Chanos. So Who Pays When One Crashes?",
-          "link": "https://www.tikr.com/blog/tesla-has-not-assumed-product-liability-for-privately-owned-cybercabs-per-jim-chanos-so-who-pays-when-one-crashes?ref=yahoofinance&tlnk=yf-261225-mww66473",
+          "title": "Elon Musk’s Optimus has a 50,000-robot problem",
+          "link": "https://www.thestreet.com/technology/elon-musk-optimus-has-50000-humanoid-robot-problem-china",
           "source": "TSLA"
         },
         {
-          "title": "1 \"Magnificent Seven\" Stock to Buy Ahead of 2027, and 1 to Sell",
-          "link": "https://www.fool.com/investing/2026/12/25/1-magnificent-seven-stock-buy-ahead-of-2027-1-to-sell/",
+          "title": "Claude AI Predicts 55% Chance of 10,000 Amazon Job Cuts",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/claude-ai-predicts-55-chance-115337335.html",
           "source": "TSLA"
         },
         {
-          "title": "Wall Street Expects Tesla to Deliver About 479,600 Vehicles in Q4. This Is the Number That Would Make 2026 a Record Year.",
-          "link": "https://www.fool.com/investing/2026/12/24/wall-street-expects-tesla-to-deliver-about-479-600-vehicles-in-q4-this-is-the-number-that-would-make-2026-a-record-year/",
+          "title": "3 Magnificent Seven Stocks to Buy Before 2027 (And 1 to Avoid)",
+          "link": "https://www.fool.com/investing/2026/12/28/3-magnificent-seven-stocks-to-buy-before-2027-and-1-to-avoid/",
           "source": "TSLA"
         },
         {
-          "title": "Uber founder sends Elon Musk a rare message",
-          "link": "https://www.thestreet.com/automotive/uber-founder-sends-elon-musk-message-tesla-cybercab",
+          "title": "Tilson Flips to Cybercab Bull. Uber Has a Problem: Austin Cybercab Fares Fell 28% in a Day",
+          "link": "https://www.tikr.com/blog/tilson-flips-to-cybercab-bull-uber-has-a-problem-austin-cybercab-fares-fell-28-in-a-day?ref=yahoofinance&tlnk=yf-261228-35f527qg",
           "source": "TSLA"
         }
       ],
       "MU": [
         {
-          "title": "Nvidia and Micron Can't Make AI Chips Without These 2 Growth Stocks. Here's Why They Could Soar in 2027.",
-          "link": "https://www.fool.com/investing/2026/12/25/nvidia-and-micron-can-t-make-ai-chips-without-these-2-growth-stocks-here-s-why-they-could-soar-in-2027/",
+          "title": "Mizuho’s Klein shares his top tech stock picks and avoids for 2027",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/mizuho-jordan-klein-shares-top-122404632.html",
           "source": "MU"
         },
         {
-          "title": "Opinion: 2027 Brings “a Supply Chain Squeeze Unlike Anything We’ve Seen Yet,” per Beth Kindig. Micron’s Pricing Power Gets Stronger",
-          "link": "https://www.tikr.com/blog/opinion-2027-brings-a-supply-chain-squeeze-unlike-anything-weve-seen-yet-per-beth-kindig-microns-pricing-power-gets-stronger?ref=yahoofinance&tlnk=yf-261225-x9mfrrvv",
+          "title": "“Over 20% Improved Power Efficiency,” Says SK Hynix of Its HBM4E. Micron’s Low-Power Pitch Now Has Company",
+          "link": "https://www.tikr.com/blog/over-20-improved-power-efficiency-says-sk-hynix-of-its-hbm4e-microns-low-power-pitch-now-has-company?ref=yahoofinance&tlnk=yf-261228-chgjwcc5",
           "source": "MU"
         },
         {
-          "title": "Falling P/Es Mean Stocks “Tend to Miss or Disappoint,” per Michael Batnick. Micron’s Shrinking Multiple Is a Warning",
-          "link": "https://www.tikr.com/blog/falling-p-es-mean-stocks-tend-to-miss-or-disappoint-per-michael-batnick-microns-shrinking-multiple-is-a-warning?ref=yahoofinance&tlnk=yf-261225-cxc6x2j7",
+          "title": "SK Hynix and Samsung Stocks Slide in Asia’s First Trade on Trump’s Chip-Bill Flip",
+          "link": "https://247wallst.com/investing/2026/12/28/sk-hynix-and-samsung-stocks-slide-in-asias-first-trade-on-trumps-chip-bill-flip/",
           "source": "MU"
         },
         {
-          "title": "Do Longer Contracts Make Micron Stock a Buy?",
-          "link": "https://www.fool.com/investing/2026/12/25/do-longer-contracts-make-micron-stock-a-buy/",
+          "title": "Chip shares fall as strict new U.S. chip export curbs loom",
+          "link": "https://finance.yahoo.com/technology/articles/chip-shares-fall-strict-u-115939938.html",
           "source": "MU"
         },
         {
-          "title": "This Analyst Picks Bloom Energy As His ‘Single Best Idea’ For 2027, Broadcom ‘Safest’ Bet",
-          "link": "https://stocktwits.com/news-articles/markets/equity/this-analyst-picks-bloom-energy-as-his-single-best-idea-for-2027-broadcom-safest-bet/cNdleYWRaJt",
+          "title": "AI Chips Update - Omantel and Dyna.Ai Propel Oman's AI Transformation",
+          "link": "https://finance.yahoo.com/technology/ai/articles/ai-chips-omantel-dyna-ai-113716280.html",
           "source": "MU"
         }
       ],
       "NKE": [
         {
-          "title": "LeBron James Sticks With Nike After Kevin Durant's Exit",
-          "link": "https://finance.yahoo.com/media-advertising/articles/lebron-james-sticks-nike-kevin-173737342.html",
+          "title": "Better Dividend Stock for Retirees: Nike vs. Procter & Gamble",
+          "link": "https://www.tikr.com/blog/better-dividend-stock-for-retirees-nike-vs-procter-gamble?ref=yahoofinancedividend&tlnk=yf-261228-p42p3jh9",
           "source": "NKE"
         },
         {
-          "title": "Sector Update: Consumer Stocks Higher in Afternoon Trading",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-higher-afternoon-171522584.html",
+          "title": "Nike Doesn’t Expect Sales to Grow Again Until 2029. What It Means If You’re Holding NKE Stock for a Comeback.",
+          "link": "https://www.barchart.com/story/news/9447727/nike-doesnt-expect-sales-to-grow-again-until-2029-what-it-means-if-youre-holding-nke-stock-for-a-comeback",
           "source": "NKE"
         },
         {
-          "title": "How Does Nike Stock Do In A Market Crash?",
-          "link": "https://www.trefis.com/stock/nke/articles/638427/how-does-nike-stock-do-in-a-market-crash/2026-12-24",
+          "title": "Kimberly-Clark or Nike: Only One Gets My Dividend Dollars for the Next 20 Years",
+          "link": "https://www.tikr.com/blog/kimberly-clark-or-nike-only-one-gets-my-dividend-dollars-for-the-next-20-years?ref=yahoofinancedividend&tlnk=yf-261227-23gg24h3",
           "source": "NKE"
         },
         {
-          "title": "DOW back above 50K, Huang returns to the public eye, bridging the gap between AI and Main St.",
-          "link": "https://finance.yahoo.com/video/dow-back-above-50k-huang-returns-to-the-public-eye-bridging-the-gap-between-ai-and-main-st-150721877.html",
+          "title": "Kevin Durant 'Shocked' as Nike Abruptly Ends Lifetime Deal With NBA Star — Could LeBron James Be Next?",
+          "link": "https://finance.yahoo.com/media-advertising/articles/kevin-durant-shocked-nike-abruptly-104506126.html",
           "source": "NKE"
         },
         {
-          "title": "Nike Is the Dow's Biggest Loser of 2026. Is It a Buy Before 2027?",
-          "link": "https://www.fool.com/investing/2026/12/24/nike-is-the-dows-biggest-loser-of-2026-is-it-a-buy-before-2027/",
+          "title": "A $1,500,000 Portfolio in Nike, Newell Brands and Prudential Pays $75,521 a Year in Dividends. Here’s What Happens if One Cuts",
+          "link": "https://www.tikr.com/blog/a-1500000-portfolio-in-nike-newell-brands-and-prudential-pays-76934-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261226-vprr78j9",
           "source": "NKE"
         }
       ]
