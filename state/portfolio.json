@@ -1,6 +1,13 @@
 {
-  "cash": 9593.314729796328,
-  "positions": {},
+  "cash": 8633.983256816695,
+  "positions": {
+    "TSLA": {
+      "shares": 2.469544185508022,
+      "avg_price": 388.4649963378906,
+      "underwater": false,
+      "opened": "2026-12-31"
+    }
+  },
   "trades": [
     {
       "time": "2026-10-23T10:17:51",
@@ -337,6 +344,14 @@
       "shares": 2.4287,
       "price": 387.41,
       "reason": "Zeitlimit"
+    },
+    {
+      "time": "2026-12-31T15:08:34",
+      "side": "BUY",
+      "ticker": "TSLA",
+      "shares": 2.4695,
+      "price": 388.46,
+      "reason": "Einstieg"
     }
   ]
 }
