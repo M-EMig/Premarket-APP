@@ -1,25 +1,6 @@
 {
-  "cash": 6834.677938828295,
-  "positions": {
-    "NKE": {
-      "shares": 27.15871735527825,
-      "avg_price": 36.279998779296875,
-      "underwater": true,
-      "opened": "2026-11-30"
-    },
-    "AAPL": {
-      "shares": 2.7549804383162706,
-      "avg_price": 357.6498107910156,
-      "underwater": true,
-      "opened": "2026-11-30"
-    },
-    "TSLA": {
-      "shares": 2.428680069094584,
-      "avg_price": 405.70001220703125,
-      "underwater": true,
-      "opened": "2026-11-30"
-    }
-  },
+  "cash": 9593.314729796328,
+  "positions": {},
   "trades": [
     {
       "time": "2026-10-23T10:17:51",
@@ -331,6 +312,30 @@
       "ticker": "SAP.DE",
       "shares": 4.8731,
       "price": 189.76,
+      "reason": "Zeitlimit"
+    },
+    {
+      "time": "2026-12-31T11:57:09",
+      "side": "SELL",
+      "ticker": "NKE",
+      "shares": 27.1587,
+      "price": 32.46,
+      "reason": "Zeitlimit"
+    },
+    {
+      "time": "2026-12-31T11:57:09",
+      "side": "SELL",
+      "ticker": "AAPL",
+      "shares": 2.755,
+      "price": 339.81,
+      "reason": "Zeitlimit"
+    },
+    {
+      "time": "2026-12-31T11:57:09",
+      "side": "SELL",
+      "ticker": "TSLA",
+      "shares": 2.4287,
+      "price": 387.41,
       "reason": "Zeitlimit"
     }
   ]
